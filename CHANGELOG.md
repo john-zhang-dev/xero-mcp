@@ -16,6 +16,13 @@
 
 
 
+## [2.2.5](https://github.com/john-zhang-dev/xero-mcp/compare/xero-mcp-v2.2.4...xero-mcp-v2.2.5) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#174](https://github.com/john-zhang-dev/xero-mcp/issues/174)) ([74cffe5](https://github.com/john-zhang-dev/xero-mcp/commit/74cffe5832849b81e902b521d1d901b55b5b04f9))
+
 ## [2.2.4](https://github.com/john-zhang-dev/xero-mcp/compare/xero-mcp-v2.2.3...xero-mcp-v2.2.4) (2026-12-06)
 
 
