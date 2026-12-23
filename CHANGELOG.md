@@ -16,6 +16,15 @@
 
 
 
+## [2.2.5](https://github.com/john-zhang-dev/xero-mcp/compare/xero-mcp-v2.2.4...xero-mcp-v2.2.5) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** bump axios from 1.20.0 to 1.23.0 ([#181](https://github.com/john-zhang-dev/xero-mcp/issues/181)) ([79f62e6](https://github.com/john-zhang-dev/xero-mcp/commit/79f62e6551a9c6b3c453d92a9ad8980d827fafc8))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#174](https://github.com/john-zhang-dev/xero-mcp/issues/174)) ([74cffe5](https://github.com/john-zhang-dev/xero-mcp/commit/74cffe5832849b81e902b521d1d901b55b5b04f9))
+* **deps:** bump hono from 4.13.18 to 4.13.28 ([#180](https://github.com/john-zhang-dev/xero-mcp/issues/180)) ([52b60a6](https://github.com/john-zhang-dev/xero-mcp/commit/52b60a68f56efa916ce6a0e24f1dd0c2492f02c8))
+
 ## [2.2.4](https://github.com/john-zhang-dev/xero-mcp/compare/xero-mcp-v2.2.3...xero-mcp-v2.2.4) (2026-12-06)
 
 
